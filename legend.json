@@ -1,0 +1,64 @@
+{
+  "layers": [
+    {
+      "id": "not-detected-the-saddles",
+      "name": "Not detected- The Saddles",
+      "type": "vector",
+      "sld": "sld/not-detected-the-saddles.sld"
+    },
+    {
+      "id": "not-detected-dolf-pond",
+      "name": "Not detected- Dolf Pond",
+      "type": "vector",
+      "sld": "sld/not-detected-dolf-pond.sld"
+    },
+    {
+      "id": "confirmed-presence-dom",
+      "name": "Confirmed presence- Dom",
+      "type": "vector",
+      "sld": "sld/confirmed-presence-dom.sld"
+    },
+    {
+      "id": "unconfirmed-presence-the-saddles",
+      "name": "Unconfirmed presence-The Saddles",
+      "type": "vector",
+      "sld": "sld/unconfirmed-presence-the-saddles.sld"
+    },
+    {
+      "id": "elevation_1000ft_demarcation",
+      "name": "elevation_1000ft_demarcation",
+      "type": "raster",
+      "sld": "sld/elevation_1000ft_demarcation.sld"
+    },
+    {
+      "id": "export_stream_segments",
+      "name": "export_stream_segments",
+      "type": "raster",
+      "sld": "sld/export_stream_segments.sld"
+    },
+    {
+      "id": "whitehall_dem_1m",
+      "name": "whitehall_dem_1m",
+      "type": "raster",
+      "sld": "sld/whitehall_dem_1m.sld"
+    },
+    {
+      "id": "whitehall_hcd_v1_score",
+      "name": "whitehall_hcd_v1_score",
+      "type": "raster",
+      "sld": "sld/whitehall_hcd_v1_score.sld"
+    },
+    {
+      "id": "whitehall_residual_r75",
+      "name": "whitehall_residual_r75",
+      "type": "raster",
+      "sld": "sld/whitehall_residual_r75.sld"
+    },
+    {
+      "id": "whitehall_slope_1m_dem",
+      "name": "whitehall_slope_1m_dem",
+      "type": "raster",
+      "sld": "sld/whitehall_slope_1m_dem.sld"
+    }
+  ]
+}

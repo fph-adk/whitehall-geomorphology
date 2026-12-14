@@ -1,0 +1,203 @@
+{
+  "version": 3,
+  "title": "Whitehall - geomorphology",
+  "layers": [
+    {
+      "type": "vector",
+      "renderMode": "tiles",
+      "order": 0,
+      "id": "not-detected-the-saddles",
+      "name": "Not detected- The Saddles",
+      "bbox": [
+        -73.4655200352932,
+        43.52645907440819,
+        -73.41974919875369,
+        43.54918530231497
+      ],
+      "opacity": 1.0,
+      "tilesUrl": "tiles/not-detected-the-saddles/{z}/{x}/{y}.png",
+      "minZoom": 10,
+      "maxZoom": 16,
+      "tileSize": 256,
+      "tileCount": 99
+    },
+    {
+      "type": "vector",
+      "renderMode": "tiles",
+      "order": 1,
+      "id": "not-detected-dolf-pond",
+      "name": "Not detected- Dolf Pond",
+      "bbox": [
+        -73.45581060090342,
+        43.488113533388656,
+        -73.4382260304431,
+        43.494569502879244
+      ],
+      "opacity": 1.0,
+      "tilesUrl": "tiles/not-detected-dolf-pond/{z}/{x}/{y}.png",
+      "minZoom": 10,
+      "maxZoom": 16,
+      "tileSize": 256,
+      "tileCount": 24
+    },
+    {
+      "type": "vector",
+      "renderMode": "tiles",
+      "order": 2,
+      "id": "confirmed-presence-dom",
+      "name": "Confirmed presence- Dom",
+      "bbox": [
+        -73.46136726713554,
+        43.54230709391024,
+        -73.46112977326585,
+        43.54259419475674
+      ],
+      "opacity": 1.0,
+      "tilesUrl": "tiles/confirmed-presence-dom/{z}/{x}/{y}.png",
+      "minZoom": 10,
+      "maxZoom": 16,
+      "tileSize": 256,
+      "tileCount": 7
+    },
+    {
+      "type": "vector",
+      "renderMode": "tiles",
+      "order": 3,
+      "id": "unconfirmed-presence-the-saddles",
+      "name": "Unconfirmed presence-The Saddles",
+      "bbox": [
+        -73.4293923447739,
+        43.5332231573701,
+        -73.42513415147418,
+        43.536221915004475
+      ],
+      "opacity": 1.0,
+      "tilesUrl": "tiles/unconfirmed-presence-the-saddles/{z}/{x}/{y}.png",
+      "minZoom": 10,
+      "maxZoom": 16,
+      "tileSize": 256,
+      "tileCount": 8
+    },
+    {
+      "type": "raster",
+      "renderMode": "tiles",
+      "order": 4,
+      "id": "elevation_1000ft_demarcation",
+      "name": "elevation_1000ft_demarcation",
+      "bbox": [
+        -73.48530450731046,
+        43.47688172308142,
+        -73.40901525756476,
+        43.55889843172323
+      ],
+      "opacity": 1.0,
+      "queryable": false,
+      "tilesUrl": "tiles/elevation_1000ft_demarcation/{z}/{x}/{y}.png",
+      "minZoom": 10,
+      "maxZoom": 16,
+      "tileSize": 256,
+      "tileCount": 453
+    },
+    {
+      "type": "raster",
+      "renderMode": "tiles",
+      "order": 5,
+      "id": "export_stream_segments",
+      "name": "export_stream_segments",
+      "bbox": [
+        -73.48530450731046,
+        43.47688172308142,
+        -73.40901525756476,
+        43.55889843172323
+      ],
+      "opacity": 1.0,
+      "queryable": false,
+      "tilesUrl": "tiles/export_stream_segments/{z}/{x}/{y}.png",
+      "minZoom": 10,
+      "maxZoom": 16,
+      "tileSize": 256,
+      "tileCount": 453
+    },
+    {
+      "type": "raster",
+      "renderMode": "tiles",
+      "order": 6,
+      "id": "whitehall_dem_1m",
+      "name": "whitehall_dem_1m",
+      "bbox": [
+        -73.48530450730942,
+        43.47688172308042,
+        -73.40901525756374,
+        43.558898431722234
+      ],
+      "opacity": 1.0,
+      "queryable": false,
+      "tilesUrl": "tiles/whitehall_dem_1m/{z}/{x}/{y}.png",
+      "minZoom": 10,
+      "maxZoom": 16,
+      "tileSize": 256,
+      "tileCount": 453
+    },
+    {
+      "type": "raster",
+      "renderMode": "tiles",
+      "order": 7,
+      "id": "whitehall_hcd_v1_score",
+      "name": "whitehall_hcd_v1_score",
+      "bbox": [
+        -73.48530450731046,
+        43.47688172308142,
+        -73.40901525756476,
+        43.55889843172323
+      ],
+      "opacity": 1.0,
+      "queryable": false,
+      "tilesUrl": "tiles/whitehall_hcd_v1_score/{z}/{x}/{y}.png",
+      "minZoom": 10,
+      "maxZoom": 16,
+      "tileSize": 256,
+      "tileCount": 453
+    },
+    {
+      "type": "raster",
+      "renderMode": "tiles",
+      "order": 8,
+      "id": "whitehall_residual_r75",
+      "name": "whitehall_residual_r75",
+      "bbox": [
+        -73.48530450731046,
+        43.47688172308142,
+        -73.40901525756476,
+        43.55889843172323
+      ],
+      "opacity": 1.0,
+      "queryable": false,
+      "tilesUrl": "tiles/whitehall_residual_r75/{z}/{x}/{y}.png",
+      "minZoom": 10,
+      "maxZoom": 16,
+      "tileSize": 256,
+      "tileCount": 453
+    },
+    {
+      "type": "raster",
+      "renderMode": "tiles",
+      "order": 9,
+      "id": "whitehall_slope_1m_dem",
+      "name": "whitehall_slope_1m_dem",
+      "bbox": [
+        -73.48530450730942,
+        43.47688172308042,
+        -73.40901525756374,
+        43.558898431722234
+      ],
+      "opacity": 1.0,
+      "queryable": false,
+      "tilesUrl": "tiles/whitehall_slope_1m_dem/{z}/{x}/{y}.png",
+      "minZoom": 10,
+      "maxZoom": 16,
+      "tileSize": 256,
+      "tileCount": 453
+    }
+  ],
+  "legend": "legend.json"
+}

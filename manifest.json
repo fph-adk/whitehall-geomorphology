@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "title": "Whitehall - geomorphology",
+  "title": "Whitehall — Geomorphological Screening for Potential HWA Refugia",
   "layers": [
     {
       "type": "vector",
@@ -199,5 +199,6 @@
       "tileCount": 453
     }
   ],
-  "legend": "legend.json"
+  "legend": "legend.json",
+  "story": "story.json"
 }

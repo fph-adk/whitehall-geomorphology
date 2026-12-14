@@ -1,0 +1,53 @@
+{
+  "sections": [
+    {
+      "key": "intro",
+      "title": "Research Motivation",
+      "body": "The motivation for undertaking this GIS study is to identify potential hemlock woolly adelgid (HWA) refugia within and around the Adirondack PRISM region. Understanding where HWA successfully establishes and persists may help inform management and research decisions, including:\n\n• Identifying locations of confirmed presence and tracking changes in spatial distribution over time.\n\n• Identifying persistent population reservoirs that may be sheltered from extreme cold events.\n\n• Locating reliable prey populations to support biological control releases.\n\n• Developing a better understanding of the landforms and environmental conditions that HWA finds habitable.",
+      "center": null,
+      "zoom": null
+    },
+    {
+      "key": "sec:field",
+      "title": "Field Observations and Hypothesis",
+      "body": "A field visit to The Saddles State Forest inspired the hypothesis that the underlying geology, topography and geomorphic history of the area have produced distinctive landforms that may promote HWA habitability.\n\nSurface runoff enters stadium-like depressions, approximately 50 to 100 feet in radius, characterized by obligate wetland vegetation and slow-moving surface water. Hemlock trees line the perimeter of these landforms, with some more favorably positioned to receive morning solar radiation than others.\n\nThese emergent wetland environments may provide localized conditions favorable to HWA persistence, potentially reducing exposure to desiccation and extreme cold while supporting the health and vigor of host hemlock trees.",
+      "center": null,
+      "zoom": null
+    },
+    {
+      "key": "sec:model",
+      "title": "GIS Model Development",
+      "body": "To further investigate this hypothesis, a GIS-based terrain model was developed. The objectives are to compare field observations with model outputs and to support future field surveys by identifying locations that satisfy specific geomorphological criteria.\n\nThe model uses elevation data with a one-meter spatial resolution, processed through a series of GIS algorithms to characterize terrain slope, surface drainage, local topographic depressions and spatial relationships among these features.",
+      "center": null,
+      "zoom": null
+    },
+    {
+      "key": "sec:hcd",
+      "title": "Geomorphological Screening Metric",
+      "body": "The primary deliverable is a geomorphological screening metric, designated HCD-V1, accompanied by contextual GIS layers to assist with interpretation.\n\nHCD-V1 is an exploratory screening tool informed by field observations at The Saddles. The model has not been calibrated or statistically validated.\n\nIt does not explicitly account for hemlock distribution, solar exposure, groundwater discharge, canopy structure, air temperature or HWA dispersal. Furthermore, topographic depressions may promote cold-air pooling, potentially creating conditions unfavorable to HWA survivorship.\n\nThe screening metric should therefore be interpreted as a tool for identifying candidate landforms for further investigation, rather than as a prediction of HWA presence or persistence.",
+      "center": null,
+      "zoom": null
+    },
+    {
+      "key": "sec:elevation",
+      "title": "Elevation as a Contextual Variable",
+      "body": "The interactive map includes a reference elevation of 1,000 feet above sea level to facilitate consideration of atmospheric lapse rates and the relationship between elevation and temperature.\n\nPrevious field observations have identified HWA presence at the following elevations:\n\nGREAT SACANDAGA LAKE\nMaximum observed elevation: 1,245 feet\nApproximate height above local terrain base: 500 feet\n\nLAKE GEORGE GRABEN\nMaximum observed elevation: 900 feet\nApproximate height above local terrain base: 500 feet\n\nTHE SADDLES\nMaximum observed elevation: 700 feet\nApproximate height above local terrain base: 600 feet\n\nAlthough these locations differ in absolute elevation, their maximum observed elevations exhibit similarities when referenced to the surrounding terrain base.\n\nThe 1,000-foot elevation demarcation is included as a reference layer to support the planning of future surveys that challenge historical observations. It is not intended to represent an established biological limit or an exclusion criterion within the screening model.",
+      "center": null,
+      "zoom": null
+    },
+    {
+      "key": "sec:future",
+      "title": "Future Investigation",
+      "body": "Prospective field surveys at The Saddles and the adjacent Dolph Pond State Forest are proposed to further evaluate the utility of the screening method, including its applicability beyond the sites that informed its development.\n\nFuture microclimate instrumentation may help characterize the environmental conditions associated with candidate landforms and determine whether these environments provide conditions favorable to HWA persistence.\n\nTogether, targeted field surveys and environmental monitoring may help establish whether geomorphological screening is a useful approach for identifying potential HWA refugia across the broader Adirondack region.",
+      "center": null,
+      "zoom": null
+    },
+    {
+      "key": "sec:appendix",
+      "title": "Technical Appendix — HCD-V1",
+      "body": "DIGITAL ELEVATION MODEL\n\nSource: 2015 Warren, Washington and Essex County LiDAR acquisition.\n\nSpatial resolution: 1 meter.\nStudy area: 6 × 9 kilometers (54 square kilometers).\nGrid size: 54 million cells.\nCoordinate reference system: NAD83(2011) / UTM Zone 18N (EPSG:6347).\n\nTERRAIN PROCESSING\n\nTerrain slope was calculated using the Horn algorithm. Surface drainage was approximated using D8 flow routing in GRASS GIS.\n\nLocal elevation residuals were calculated by subtracting the original DEM elevation from the mean elevation within a circular neighborhood of 75 meters radius. Neighborhood averaging was performed using FFT-based convolution.\n\nHCD-V1 SCREENING CRITERIA\n\nC1 — Relatively flat terrain\nTerrain slope ≤ 6 degrees.\n\nC2 — Proximity to steep terrain\nWithin 30 meters of terrain having a slope ≥ 12 degrees.\n\nC3 — Proximity to modeled drainage\nWithin 20 meters of a modeled drainage pathway having a contributing area ≥ 2,500 square meters.\n\nC4 — Local topographic depression\nElevation ≥ 1.5 meters below the local mean elevation calculated within a 75-meter radius.\n\nSCORING\n\nEach criterion is binary and equally weighted.\n\nHCD-V1 = C1 + C2 + C3 + C4\n\nPossible scores range from zero to four. A score of four indicates that all four geomorphological screening criteria have been satisfied.\n\nThe criteria are not necessarily statistically independent. Thresholds and weights have not been calibrated against biological observations.\n\nThe 1,000-foot elevation demarcation is a separate contextual layer and does not contribute to the HCD-V1 score.\n\nVersion 0.2 — December 13, 2026.",
+      "center": null,
+      "zoom": null
+    }
+  ]
+}

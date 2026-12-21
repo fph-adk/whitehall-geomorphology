@@ -49,22 +49,28 @@
       "sld": "sld/the_saddles_state_forest_trail.sld"
     },
     {
+      "id": "whitehall_annotations",
+      "name": "whitehall_annotations",
+      "type": "vector",
+      "sld": "sld/whitehall_annotations.sld"
+    },
+    {
       "id": "dem_1m",
       "name": "dem_1m",
       "type": "raster",
       "sld": "sld/dem_1m.sld"
     },
     {
+      "id": "first-light-jan",
+      "name": "First Light Jan",
+      "type": "raster",
+      "sld": "sld/first-light-jan.sld"
+    },
+    {
       "id": "hcd_v1_score",
       "name": "hcd_v1_score",
       "type": "raster",
       "sld": "sld/hcd_v1_score.sld"
-    },
-    {
-      "id": "winter-mean-first-light-delay",
-      "name": "Winter Mean First Light Delay",
-      "type": "raster",
-      "sld": "sld/winter-mean-first-light-delay.sld"
     },
     {
       "id": "slope_1m_dem",

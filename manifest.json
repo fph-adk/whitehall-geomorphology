@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "title": "My story map",
+  "title": "Whitehall — Geomorphological Screening for Potential HWA Refugia",
   "layers": [
     {
       "type": "vector",
@@ -158,9 +158,28 @@
       "tileCount": 71
     },
     {
-      "type": "raster",
+      "type": "vector",
       "renderMode": "tiles",
       "order": 8,
+      "id": "whitehall_annotations",
+      "name": "whitehall_annotations",
+      "bbox": [
+        -73.4392288695257,
+        43.530444284645085,
+        -73.42935379212997,
+        43.536351563753676
+      ],
+      "opacity": 1.0,
+      "tilesUrl": "tiles/whitehall_annotations/{z}/{x}/{y}.png",
+      "minZoom": 10,
+      "maxZoom": 16,
+      "tileSize": 256,
+      "tileCount": 19
+    },
+    {
+      "type": "raster",
+      "renderMode": "tiles",
+      "order": 9,
       "id": "dem_1m",
       "name": "dem_1m",
       "bbox": [
@@ -180,7 +199,27 @@
     {
       "type": "raster",
       "renderMode": "tiles",
-      "order": 9,
+      "order": 10,
+      "id": "first-light-jan",
+      "name": "First Light Jan",
+      "bbox": [
+        -73.48530450730942,
+        43.47688172308042,
+        -73.40901525756374,
+        43.558898431722234
+      ],
+      "opacity": 1.0,
+      "queryable": false,
+      "tilesUrl": "tiles/first-light-jan/{z}/{x}/{y}.png",
+      "minZoom": 10,
+      "maxZoom": 16,
+      "tileSize": 256,
+      "tileCount": 453
+    },
+    {
+      "type": "raster",
+      "renderMode": "tiles",
+      "order": 11,
       "id": "hcd_v1_score",
       "name": "hcd_v1_score",
       "bbox": [
@@ -200,27 +239,7 @@
     {
       "type": "raster",
       "renderMode": "tiles",
-      "order": 10,
-      "id": "winter-mean-first-light-delay",
-      "name": "Winter Mean First Light Delay",
-      "bbox": [
-        -73.48530450730942,
-        43.47688172308042,
-        -73.40901525756374,
-        43.558898431722234
-      ],
-      "opacity": 1.0,
-      "queryable": false,
-      "tilesUrl": "tiles/winter-mean-first-light-delay/{z}/{x}/{y}.png",
-      "minZoom": 10,
-      "maxZoom": 16,
-      "tileSize": 256,
-      "tileCount": 453
-    },
-    {
-      "type": "raster",
-      "renderMode": "tiles",
-      "order": 11,
+      "order": 12,
       "id": "slope_1m_dem",
       "name": "slope_1m_dem",
       "bbox": [
@@ -240,7 +259,7 @@
     {
       "type": "raster",
       "renderMode": "tiles",
-      "order": 12,
+      "order": 13,
       "id": "whitehall_tdc_v1_coherence_5m",
       "name": "whitehall_tdc_v1_coherence_5m",
       "bbox": [

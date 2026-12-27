@@ -79,10 +79,10 @@
       "sld": "sld/slope_1m_dem.sld"
     },
     {
-      "id": "whitehall_tdc_v1_coherence_5m",
-      "name": "whitehall_tdc_v1_coherence_5m",
+      "id": "winter-morning-solar-exposure",
+      "name": "Winter Morning Solar Exposure",
       "type": "raster",
-      "sld": "sld/whitehall_tdc_v1_coherence_5m.sld"
+      "sld": "sld/winter-morning-solar-exposure.sld"
     }
   ]
 }

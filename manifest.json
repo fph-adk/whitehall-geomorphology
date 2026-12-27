@@ -121,22 +121,30 @@
     },
     {
       "type": "vector",
-      "renderMode": "tiles",
-      "order": 6,
+      "renderMode": "geojson",
       "id": "not_detected",
       "name": "not_detected",
+      "order": 6,
       "bbox": [
-        -73.4744167624403,
-        43.52587106718629,
-        -73.42152796053718,
-        43.54597698779151
+        -73.4415358,
+        43.5274613,
+        -73.4252806,
+        43.5374603
       ],
       "opacity": 1.0,
-      "tilesUrl": "tiles/not_detected/{z}/{x}/{y}.png",
-      "minZoom": 10,
-      "maxZoom": 16,
-      "tileSize": 256,
-      "tileCount": 95
+      "file": "not_detected_points.geojson",
+      "style": {
+        "mode": "single",
+        "style": {
+          "kind": "point",
+          "radius": 5.5,
+          "color": "#e8d6ff",
+          "fillColor": "#a000ff",
+          "weight": 1.5,
+          "opacity": 1,
+          "fillOpacity": 1
+        }
+      }
     },
     {
       "type": "vector",
@@ -159,22 +167,19 @@
     },
     {
       "type": "vector",
-      "renderMode": "tiles",
+      "renderMode": "annotations",
       "order": 8,
       "id": "whitehall_annotations",
       "name": "whitehall_annotations",
       "bbox": [
-        -73.4392288695257,
-        43.530444284645085,
-        -73.42935379212997,
-        43.536351563753676
+        -73.4391722333088,
+        43.53051238424212,
+        -73.42818438664817,
+        43.536338256981985
       ],
       "opacity": 1.0,
-      "tilesUrl": "tiles/whitehall_annotations/{z}/{x}/{y}.png",
-      "minZoom": 10,
-      "maxZoom": 16,
-      "tileSize": 256,
-      "tileCount": 19
+      "file": "whitehall_annotations.geojson",
+      "minLabelZoom": 15
     },
     {
       "type": "raster",
@@ -260,8 +265,8 @@
       "type": "raster",
       "renderMode": "tiles",
       "order": 13,
-      "id": "whitehall_tdc_v1_coherence_5m",
-      "name": "whitehall_tdc_v1_coherence_5m",
+      "id": "winter-morning-solar-exposure",
+      "name": "Winter Morning Solar Exposure",
       "bbox": [
         -73.48530450730942,
         43.47688172308042,
@@ -270,7 +275,7 @@
       ],
       "opacity": 1.0,
       "queryable": false,
-      "tilesUrl": "tiles/whitehall_tdc_v1_coherence_5m/{z}/{x}/{y}.png",
+      "tilesUrl": "tiles/winter-morning-solar-exposure/{z}/{x}/{y}.png",
       "minZoom": 10,
       "maxZoom": 16,
       "tileSize": 256,

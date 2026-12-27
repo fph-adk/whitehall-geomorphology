@@ -1082,6 +1082,84 @@
       const fallbackColor = palette(idx);
       setBoundsFromBbox(layerMeta);
 
+      // WHITEHALL LIVE LABELS BEGIN
+      // A separate Leaflet pane, above all QStoryMap data panes, not an XYZ tile.
+      if (layerMeta.renderMode === "annotations" && layerMeta.file) {
+        const annotationPane = ensurePane(
+          map, "whitehall-labels-" + layerMeta.id,
+          overlayPaneZ(ordered.length, 40)
+        );
+        const pane = map.getPane(annotationPane);
+        pane.style.pointerEvents = "none";
+
+        if (!document.getElementById("whitehall-label-css")) {
+          const css = document.createElement("style");
+          css.id = "whitehall-label-css";
+          css.textContent = [
+            ".whitehall-label-icon{background:transparent!important;border:0!important;overflow:visible!important;pointer-events:none!important;}",
+            ".whitehall-label-dot{position:absolute;left:-3px;top:-3px;width:6px;height:6px;box-sizing:border-box;border:1px solid #171717;border-radius:50%;background:#f4bd55;}",
+            ".whitehall-label-text{position:absolute;left:8px;top:0;white-space:nowrap;display:block;line-height:1.15;font-family:system-ui,-apple-system,BlinkMacSystemFont,sans-serif;font-weight:650;color:#fff;transform-origin:left center;text-shadow:1px 1px 2px #000,-1px -1px 2px #000,1px -1px 2px #000,-1px 1px 2px #000,0 0 3px #000;}",
+            ".whitehall-labels-overview .whitehall-label-text{display:none;}"
+          ].join("\n");
+          document.head.appendChild(css);
+        }
+        const minLabelZoom = Number.isFinite(layerMeta.minLabelZoom) ? layerMeta.minLabelZoom : 15;
+        function syncAnnotationZoom() {
+          pane.classList.toggle("whitehall-labels-overview", map.getZoom() < minLabelZoom);
+        }
+        syncAnnotationZoom();
+        map.on("zoomend", syncAnnotationZoom);
+
+        const names = L.geoJSON(null, {
+          pointToLayer: function (feature, latlng) {
+            const p = feature.properties || {};
+            const iconContent = document.createElement("span");
+            const dot = document.createElement("span");
+            dot.className = "whitehall-label-dot";
+            const label = document.createElement("span");
+            label.className = "whitehall-label-text";
+            label.textContent = String(p.label || "");
+            const size = Number(p.font_px);
+            const angle = Number(p.rotation_deg);
+            label.style.fontSize = (Number.isFinite(size) ? size : 14) + "px";
+            label.style.transform = "translateY(-50%) rotate(" +
+              (Number.isFinite(angle) ? angle : 0) + "deg)";
+            iconContent.appendChild(dot);
+            iconContent.appendChild(label);
+            return L.marker(latlng, {
+              pane: annotationPane,
+              interactive: false,
+              keyboard: false,
+              opacity: layerMeta.opacity != null ? layerMeta.opacity : 1,
+              icon: L.divIcon({
+                className: "whitehall-label-icon",
+                html: iconContent,
+                iconSize: [0, 0],
+                iconAnchor: [0, 0]
+              })
+            });
+          }
+        }).addTo(map);
+
+        // Register the annotations like other layers, so the existing checkbox
+        // and Show all / Hide all button operate normally.
+        const rec = {meta: layerMeta, tileLayer: null, gj: names, leafletLayers: [names]};
+        layers.push(rec);
+        layerById[String(layerMeta.id)] = rec;
+
+        tasks.begin();
+        fetch(layerMeta.file, {cache: "no-cache"})
+          .then(function (r) {
+            if (!r.ok) throw new Error("Annotation GeoJSON HTTP " + r.status);
+            return r.json();
+          })
+          .then(function (data) { names.addData(data); })
+          .catch(function (err) { console.error("Whitehall live labels:", err); })
+          .finally(function () { tasks.end(); });
+        return;
+      }
+      // WHITEHALL LIVE LABELS END
+
       // Local XYZ tiles (exported from QGIS) for crisp zooming
       if (layerMeta.renderMode === "tiles" && layerMeta.tilesUrl) {
         const paneName = ensurePane(map, (layerMeta.type === "raster" ? "t-r-" : "t-v-") + layerMeta.id, overlayPaneZ(zBand, 0));

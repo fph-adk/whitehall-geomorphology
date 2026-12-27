@@ -1,0 +1,230 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.43067495738762,
+          43.53570392463909
+        ]
+      },
+      "properties": {
+        "label": "What are you Doing in my Swamp",
+        "font_px": 14.3,
+        "rotation_deg": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.43864153893517,
+          43.536338256981985
+        ]
+      },
+      "properties": {
+        "label": "One Boot Marsh",
+        "font_px": 14.3,
+        "rotation_deg": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.4294204982454,
+          43.533656188319235
+        ]
+      },
+      "properties": {
+        "label": "Sunbreak Chasm",
+        "font_px": 14.3,
+        "rotation_deg": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.43416343381655,
+          43.53051238424212
+        ]
+      },
+      "properties": {
+        "label": "Thousand Foot Hollow",
+        "font_px": 14.3,
+        "rotation_deg": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.43271525912498,
+          43.53300382952802
+        ]
+      },
+      "properties": {
+        "label": "The Unturned Stone",
+        "font_px": 14.3,
+        "rotation_deg": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.43389891884276,
+          43.53131484709716
+        ]
+      },
+      "properties": {
+        "label": "Reedhold Marsh",
+        "font_px": 14.3,
+        "rotation_deg": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.43720135344999,
+          43.532617329849906
+        ]
+      },
+      "properties": {
+        "label": "The Pulpit",
+        "font_px": 14.3,
+        "rotation_deg": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.43584801386547,
+          43.53271737221422
+        ]
+      },
+      "properties": {
+        "label": "The Congregation",
+        "font_px": 14.3,
+        "rotation_deg": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.43902625610612,
+          43.53343625746193
+        ]
+      },
+      "properties": {
+        "label": "Ridgefoot Marsh",
+        "font_px": 14.3,
+        "rotation_deg": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.43749490843591,
+          43.5322922025357
+        ]
+      },
+      "properties": {
+        "label": "West Chapel",
+        "font_px": 14.3,
+        "rotation_deg": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.43646803531267,
+          43.531872585602116
+        ]
+      },
+      "properties": {
+        "label": "Crooked Finger",
+        "font_px": 14.3,
+        "rotation_deg": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.4391722333088,
+          43.5327643710777
+        ]
+      },
+      "properties": {
+        "label": "Fisher's Rest",
+        "font_px": 14.3,
+        "rotation_deg": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.43856277256248,
+          43.53311794593864
+        ]
+      },
+      "properties": {
+        "label": "Little Cloister",
+        "font_px": 14.3,
+        "rotation_deg": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.43000457476192,
+          43.53341253695675
+        ]
+      },
+      "properties": {
+        "label": "Whetstone Marsh",
+        "font_px": 14.3,
+        "rotation_deg": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.42818438664817,
+          43.534761230259704
+        ]
+      },
+      "properties": {
+        "label": "Devil's Laundry Basket",
+        "font_px": 14.3,
+        "rotation_deg": 0
+      }
+    }
+  ]
+}

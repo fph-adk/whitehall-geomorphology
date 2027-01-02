@@ -1,88 +1,146 @@
 {
   "layers": [
     {
-      "id": "confirmed_presence",
-      "name": "confirmed_presence",
+      "id": "01_whitehall_unconfirmed_presence_source",
+      "name": "Unconfirmed HWA Presence",
       "type": "vector",
-      "sld": "sld/confirmed_presence.sld"
+      "items": [
+        {
+          "label": "Unconfirmed record",
+          "swatch": {
+            "type": "markStack",
+            "marks": [
+              {
+                "wkn": "square",
+                "size": 10,
+                "fill": "#141414",
+                "stroke": "#ffffff",
+                "strokeW": 1.5
+              }
+            ]
+          }
+        }
+      ]
     },
     {
-      "id": "clipped_bedrock",
-      "name": "clipped_bedrock",
+      "id": "02_whitehall_non_detects_source",
+      "name": "HWA Non-detections",
       "type": "vector",
-      "sld": "sld/clipped_bedrock.sld"
+      "items": [
+        {
+          "label": "HWA not detected",
+          "swatch": {
+            "type": "markStack",
+            "marks": [
+              {
+                "wkn": "circle",
+                "size": 8,
+                "fill": "none",
+                "stroke": "#E69F00",
+                "strokeW": 2
+              }
+            ]
+          }
+        }
+      ]
     },
     {
-      "id": "clipped_dec_lands",
-      "name": "clipped_dec_lands",
+      "id": "03_whitehall_confirmed_presence_source",
+      "name": "Confirmed HWA Presence",
       "type": "vector",
-      "sld": "sld/clipped_dec_lands.sld"
+      "items": [
+        {
+          "label": "Confirmed record",
+          "swatch": {
+            "type": "markStack",
+            "marks": [
+              {
+                "wkn": "circle",
+                "size": 10,
+                "fill": "#FF3030",
+                "stroke": "#ffffff",
+                "strokeW": 1.5
+              }
+            ]
+          }
+        }
+      ]
     },
     {
-      "id": "dem_1m-copy",
-      "name": "dem_1m copy",
-      "type": "raster",
-      "sld": "sld/dem_1m-copy.sld"
-    },
-    {
-      "id": "elevation_1000ft_demarcation",
-      "name": "elevation_1000ft_demarcation",
-      "type": "raster",
-      "sld": "sld/elevation_1000ft_demarcation.sld"
-    },
-    {
-      "id": "stream_segments",
-      "name": "stream_segments",
-      "type": "raster",
-      "sld": "sld/stream_segments.sld"
-    },
-    {
-      "id": "not_detected",
-      "name": "not_detected",
+      "id": "04_public_land_boundary",
+      "name": "Public Land Boundary",
       "type": "vector",
-      "sld": "sld/not_detected.sld"
+      "sld": "sld/04_public_land_boundary.sld"
     },
     {
-      "id": "the_saddles_state_forest_trail",
-      "name": "The_Saddles_State_Forest_Trail",
+      "id": "05_whitehall_annotations_source",
+      "name": "Geographic Annotations",
       "type": "vector",
-      "sld": "sld/the_saddles_state_forest_trail.sld"
+      "items": [
+        {
+          "label": "Named landform",
+          "swatch": {
+            "type": "markStack",
+            "marks": [
+              {
+                "wkn": "circle",
+                "size": 6,
+                "fill": "#f4bd55",
+                "stroke": "#171717",
+                "strokeW": 1
+              }
+            ]
+          }
+        }
+      ]
     },
     {
-      "id": "whitehall_annotations",
-      "name": "whitehall_annotations",
+      "id": "06_the_saddles_state_forest_trail",
+      "name": "The Saddles State Forest Trail",
       "type": "vector",
-      "sld": "sld/whitehall_annotations.sld"
+      "sld": "sld/06_the_saddles_state_forest_trail.sld"
     },
     {
-      "id": "dem_1m",
-      "name": "dem_1m",
+      "id": "07_bedrock_geology",
+      "name": "Bedrock Geology",
+      "type": "vector",
+      "sld": "sld/07_bedrock_geology.sld"
+    },
+    {
+      "id": "08_hcd-v1_score",
+      "name": "HCD-V1 Score",
       "type": "raster",
-      "sld": "sld/dem_1m.sld"
+      "sld": "sld/08_hcd-v1_score.sld"
     },
     {
-      "id": "first-light-jan",
-      "name": "First Light Jan",
+      "id": "09_contours_50ft_spacing",
+      "name": "Elevation Contours — 50 ft",
       "type": "raster",
-      "sld": "sld/first-light-jan.sld"
+      "sld": "sld/09_contours_50ft_spacing.sld"
     },
     {
-      "id": "hcd_v1_score",
-      "name": "hcd_v1_score",
+      "id": "10_dem_1m_rainbow",
+      "name": "Elevation — Rainbow",
       "type": "raster",
-      "sld": "sld/hcd_v1_score.sld"
+      "sld": "sld/10_dem_1m_rainbow.sld"
     },
     {
-      "id": "slope_1m_dem",
-      "name": "slope_1m_dem",
+      "id": "11_dem_1m_hillshade",
+      "name": "Hillshade",
       "type": "raster",
-      "sld": "sld/slope_1m_dem.sld"
+      "sld": "sld/11_dem_1m_hillshade.sld"
     },
     {
-      "id": "winter-morning-solar-exposure",
+      "id": "12_winter_morning_solar_exposure",
       "name": "Winter Morning Solar Exposure",
       "type": "raster",
-      "sld": "sld/winter-morning-solar-exposure.sld"
+      "sld": "sld/12_winter_morning_solar_exposure.sld"
+    },
+    {
+      "id": "13_slope_1m_basis",
+      "name": "Terrain Slope",
+      "type": "raster",
+      "sld": "sld/13_slope_1m_basis.sld"
     }
   ]
 }

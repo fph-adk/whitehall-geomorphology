@@ -225,6 +225,81 @@
         "font_px": 14.3,
         "rotation_deg": 0
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.43516461245446,
+          43.52646812949266
+        ]
+      },
+      "properties": {
+        "label": "Massive Letdown",
+        "font_px": 14.3,
+        "rotation_deg": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.43186482040618,
+          43.527080015217685
+        ]
+      },
+      "properties": {
+        "label": "Orthogon Alley",
+        "font_px": 14.3,
+        "rotation_deg": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.43284880597471,
+          43.52678070559684
+        ]
+      },
+      "properties": {
+        "label": "Flat Toe",
+        "font_px": 14.3,
+        "rotation_deg": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.43546397742928,
+          43.52649394974654
+        ]
+      },
+      "properties": {
+        "label": "Devil's Workboot",
+        "font_px": 14.3,
+        "rotation_deg": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.43608538475492,
+          43.527632023341916
+        ]
+      },
+      "properties": {
+        "label": "Anyone's Fault",
+        "font_px": 14.3,
+        "rotation_deg": 0
+      }
     }
   ]
 }

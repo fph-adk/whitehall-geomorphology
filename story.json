@@ -3,63 +3,63 @@
     {
       "key": "intro",
       "title": "Research Motivation",
-      "body": "The objective of this investigation is to identify potential hemlock woolly adelgid (HWA) refugia, determine what these locations have in common, and develop hypotheses concerning the environmental factors that contribute to HWA habitability. Identifying persistent populations may guide future surveys, help characterize population reservoirs following severe winters, and inform biological control site selection.\n\nThe Saddles and Dolph Pond State Forests are situated near the boundary of the Adirondack and Capital Region PRISMs and near the Vermont border. Given the regional distribution of HWA, I maintain communication with APIPP, Cornell's New York State Hemlock Initiative, Capital Region PRISM, and the Vermont Department of Forests, Parks and Recreation.",
+      "body": "This is an exploratory investigation of hemlock woolly adelgid (HWA) distribution at The Saddles State Forest in Whitehall, New York. My objective is to make observations, identify patterns, and develop testable hypotheses about environmental factors that may influence HWA habitability.\n\nThe emerging working proposition is that HWA presence is spatially heterogeneous. No single microrefugium mechanism has been established. Identifying persistent populations could ultimately inform survey priorities and biological control site selection.\n\nThe Saddles and Dolph Pond State Forests are near the Adirondack and Capital Region PRISM boundary and the Vermont border.",
       "center": null,
       "zoom": null
     },
     {
-      "key": "sec:week2",
-      "title": "Recent Field Observations",
-      "body": "On December 19, 2026, One Boot Marsh (920 feet elevation) was surveyed, with no HWA detected.\n\nOn December 26, surveys continued around West Chapel, The Pulpit and The Congregation, at approximately 840 feet elevation, and The Unturned Stone, at approximately 740 feet. All observations were non-detections.\n\nAn interesting observation from both outings was the elevation-dependent persistence of snow. On December 19, the snow line occurred at approximately 700–800 feet, with uniform snow coverage at 1,100 feet. On December 26, the snow line was observed at approximately 760 feet.",
+      "key": "sec:week3",
+      "title": "January 1 Field Observations",
+      "body": "On January 1, 2027, I recorded 13 unconfirmed instances of HWA presence within an approximately seven-acre stand near Orthogon Alley, south of The Saddles loop trail, at elevations of approximately 850–870 feet.\n\nSeveral unconfirmed presence points were in a terrain setting markedly different from the wetland setting associated with confirmed presence north of the trail. Eastern hemlocks were established on a terraced hillside, including trees perched atop bedrock outcrops. Two observations were explicitly associated with rock outcrops, one of which had very thin soil.\n\nDiameter at breast height was recorded for 12 of the 13 observations and ranged from 2 to 20 inches. Mature hemlocks occur on both sides of the trail, but south of the trail, a greater proportion of trees had accessible mid-crowns. Suspected HWA presence was not exclusive to mature trees. Differences in crown accessibility complicate comparisons of detection frequency.",
       "center": null,
       "zoom": null
     },
     {
       "key": "sec:elevation",
       "title": "Elevation and Current Distribution",
-      "body": "HWA presence at The Saddles has been observed at Devil's Laundry Basket, at approximately 700 feet elevation, and at two additional areas within a 300-yard radius. A historical iMapInvasives record (#1518387) documents presence at approximately 600 feet on July 9, 2024.\n\nNo presence has been recorded above 700 feet at The Saddles to date, approximately 580 feet above the surrounding Champlain Canal base elevation. The detections around Devil's Laundry Basket have not been corroborated at other comparable landforms or across the adjoining surveyed terrain. Downslope surveys have extended as far as public-land boundaries permit.\n\nFor comparison, HWA has been observed at elevations of approximately 1,245 feet near Great Sacandaga Lake and 900 feet in the Lake George graben. Both represent approximately 500 feet above their local terrain bases, motivating further investigation of relative elevation.",
+      "body": "The Orthogon Alley observations extend the upper elevation of detections at The Saddles by approximately 150–170 feet beyond the previously confirmed presence at Devil's Laundry Basket (approximately 700 feet). They are approximately 730–750 feet above the Champlain Canal base elevation.\n\nEarlier surveys at One Boot Marsh, West Chapel, The Pulpit, The Congregation, and The Unturned Stone yielded non-detections. A historical iMapInvasives record (#1518387) documents HWA presence at approximately 600 feet in 2024.\n\nThis update maps 12 confirmed presence records, 13 unconfirmed presence records, and 144 non-detection records. Note that 1,000 feet in elevation is not an established upper physiological or geographic limit but a threshold for challenging historical observations.",
       "center": null,
       "zoom": null
     },
     {
       "key": "sec:hcd",
-      "title": "Candidate Wetlands and HWA Habitability",
-      "body": "Field investigations have identified small, stadium-shaped emergent wetlands characterized by upland drainage, relatively flat bottoms, slow-moving surface water and hemlocks established around their perimeters.\n\nHCD-V1 is a geomorphological screening metric developed to locate additional candidate landforms. The working hypotheses include localized buffering against desiccation and extreme cold, differences in host-tree nutrient uptake, and the competing influence of cold-air pooling.\n\nThe localized presence around Devil's Laundry Basket raises an interesting question: what distinguishes this environment from other seemingly comparable wetlands?",
-      "center": null,
-      "zoom": null
-    },
-    {
-      "key": "sec:solar",
-      "title": "Winter Morning Solar Exposure",
-      "body": "Winter morning solar exposure is being investigated as a potential mechanism for shortening overnight cold exposure through earlier morning heating.\n\nThe Winter Morning Solar Exposure layer evaluates direct illumination at eight representative winter solar positions. The eastern slope exhibits extensive modeled illumination, interrupted by deep chasms and terrain shadows. The complementary January first-light layer helps identify differences in the onset of morning illumination.\n\nBoth are terrain-based geometric models. The proximity of the observed snow-line elevations to the highest recorded HWA presence provides another avenue for investigating local winter microclimates.",
+      "title": "Contrasting Landform Settings",
+      "body": "North of the loop trail, confirmed presence around Devil's Laundry Basket was associated with a small emergent wetland and its surroundings. HCD-V1, an unvalidated terrain-screening tool, was developed as a geomorphological screening metric to identify terrain resembling such candidate landforms.\n\nSouth of the trail, the unconfirmed presence near Orthogon Alley occurs outside the HCD-V1 candidate areas, on a terraced, rocky hillside rather than in the wetland-associated setting. The contrast broadens the range of environments warranting investigation.\n\nThe observations do not yet establish that either setting provides a persistent refuge.",
       "center": null,
       "zoom": null
     },
     {
       "key": "sec:geomorphology",
       "title": "Terrain Morphology and Bedrock Geology",
-      "body": "North of The Saddles loop trail, the terrain exhibits pronounced, elongated east–west landforms associated with mapped metasedimentary paragneiss. Their orientation and spacing may contribute to the formation of stadium-shaped wetlands.\n\nSouth of the trail, where a substantial meta-igneous gabbro body is mapped, the terrain becomes less directionally coherent and more irregular. HCD-V1 continues to identify candidate landforms in this area.\n\nAt Dolph Pond State Forest, approximately three-quarters of the property is mapped as paragneiss, with the remainder predominantly amphibolite.",
+      "body": "North of the loop trail, elongated outcrops were observed to be broadly parallel to the local direction of steepest slope. At Orthogon Alley, the outcrops were transverse to the gradient, creating a terraced hillside with hemlocks established on and around the rock.\n\nNear Massive Letdown, blocky outcrops and large upright rock masses were observed. A preliminary field identification suggests metagabbro. The mapped contact is generalized; local lithology remains to be verified.\n\nThe Bedrock Geology, Hillshade, and Terrain Slope layers provide complementary views of these landforms. Geological contrasts are observations to investigate, not evidence of a causal relationship with HWA.",
+      "center": null,
+      "zoom": null
+    },
+    {
+      "key": "sec:solar",
+      "title": "Winter Microclimate",
+      "body": "The Winter Morning Solar Exposure layer portrays modeled direct terrain illumination at eight representative winter solar positions. Earlier morning heating, shading, cold-air pooling, and thermal buffering are possible contributors to local temperature differences.\n\nDuring December surveys, the observed snow line was at approximately 700–800 feet on December 19 and approximately 760 feet on December 26.\n\nLocal instrumentation could provide temperature histories at different elevations for comparison with published HWA cold-injury and mortality conditions. Temperature would be the primary measurement; relative humidity would be exploratory. Such measurements could help determine whether cold exposure approaches known tolerance limits or whether other factors warrant investigation.",
       "center": null,
       "zoom": null
     },
     {
       "key": "sec:future",
       "title": "Next Field Investigations",
-      "body": "My next visit will transition to the south side of The Saddles loop trail to investigate candidate landforms within a different geological setting.\n\nSubsequent surveys at Dolph Pond will provide a broader elevational comparison. The property spans approximately 350–1,100 feet, with many HCD-V1 candidates occurring between 450–500 feet.\n\nThis diversity of elevation, lithology and terrain morphology will help inform future model development. I also anticipate investigating whether modeled terrain and solar exposure differences correspond to measurable microclimate conditions.",
+      "body": "I plan to conduct demarcation surveys around Orthogon Alley, including terrain around and downslope of Flat Toe. Substantial downslope terrain remains available for exploration on public lands south of the loop trail, in contrast to the more limited area north of it. Subsequent surveys at Dolph Pond could broaden the elevational and geological comparison.\n\nWinter mortality may not be the sole driver of population distribution. Crawler establishment, desiccation, vapor pressure deficit, wind exposure, host nutritional and chemical characteristics, and root-zone thermal conditions are additional exploratory avenues. Whether any of these explains the observed elevational distribution remains unresolved.\n\nFuture field measurements and surveys may help formulate and test hypotheses.",
       "center": null,
       "zoom": null
     },
     {
       "key": "sec:naming",
       "title": "Map Interpretation",
-      "body": "Landform names such as One Boot Marsh, The Congregation and Devil's Laundry Basket are informal names assigned for survey planning, organization and communication.",
+      "body": "One Boot Marsh, Devil's Laundry Basket, Orthogon Alley, Flat Toe, Massive Letdown, Devil's Workboot, and Anyone's Fault are informal landform names used for survey planning, organization, and communication.",
       "center": null,
       "zoom": null
     },
     {
       "key": "sec:appendix",
       "title": "Technical Appendix",
-      "body": "DIGITAL ELEVATION MODEL\n\n2015 Warren, Washington and Essex County LiDAR acquisition; 1-meter resolution; 6 × 9-kilometer study area comprising 54 million cells; NAD83(2011) / UTM Zone 18N (EPSG:6347).\n\nHCD-V1\n\nTerrain slope was calculated using the Horn algorithm, drainage using D8 flow routing, and local elevation differences using a 75-meter circular neighborhood.\n\nThe four equally weighted screening criteria are:\n\n• C1: Slope ≤ 6°.\n• C2: Within 30 meters of terrain with slope ≥ 12°.\n• C3: Within 20 meters of modeled drainage with contributing area ≥ 2,500 m².\n• C4: Elevation ≥ 1.5 meters below the neighborhood mean.\n\nHCD-V1 scores range from zero to four.\n\nWINTER SOLAR ANALYSIS\n\nThe 5-meter terrain model evaluates direct illumination at 9:00 AM and 10:30 AM EST on December 21, January 21, February 21 and March 21. First-light analysis uses 10-minute intervals.\n\nTERRAIN DIRECTIONAL ANALYSIS\n\nWhiteboxTools 2.4.0 and structure-tensor analysis were used to investigate terrain anisotropy, directional coherence and orientation.\n\nMedian directional coherence across four exploratory areas was 0.485 for northern paragneiss, 0.426 for southern paragneiss, 0.379 for gabbro, and 0.469 for amphibolite. Dominant axial orientations for the northern and southern paragneiss areas were approximately 88° and 176°, respectively.\n\nVersion 0.4 — December 27, 2026.",
+      "body": "DIGITAL ELEVATION MODEL\n2015 Warren, Washington, and Essex County LiDAR acquisition; 1-meter resolution; 6 × 9-kilometer study area (54 million cells); NAD83(2011) / UTM Zone 18N (EPSG:6347). Elevation contours are displayed at 50-foot intervals.\n\nHCD-V1\nFour equally weighted terrain-screening criteria (score 0–4):\n\n• C1: Slope ≤ 6°.\n• C2: Within 30 meters of terrain with slope ≥ 12°.\n• C3: Within 20 meters of modeled drainage with contributing area ≥ 2,500 m².\n• C4: Elevation ≥ 1.5 meters below the 75-meter circular neighborhood mean.\n\nSlope was calculated using the Horn algorithm and drainage using D8 flow routing.\n\nWINTER SOLAR ANALYSIS\nThe 5-meter terrain model evaluates direct illumination at 9:00 a.m. and 10:30 a.m. EST on December 21, January 21, February 21, and March 21. It models terrain shading, not measured air temperature or canopy shading.\n\nBEDROCK GEOLOGY\nNYS Museum regional bedrock mapping. The gb unit includes metagabbro, olivine metagabbro, and associated amphibolite. The field identification at Massive Letdown remains preliminary.\n\nVersion 0.5 — January 2, 2027.",
       "center": null,
       "zoom": null
     }

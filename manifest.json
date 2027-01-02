@@ -3,143 +3,86 @@
   "title": "Whitehall — Geomorphological Screening for Potential HWA Refugia",
   "layers": [
     {
-      "type": "vector",
-      "renderMode": "tiles",
+      "id": "01_whitehall_unconfirmed_presence_source",
+      "name": "Unconfirmed HWA Presence",
       "order": 0,
-      "id": "confirmed_presence",
-      "name": "confirmed_presence",
-      "bbox": [
-        -73.46265048641517,
-        43.53322315737008,
-        -73.42468544772355,
-        43.5425941947567
-      ],
       "opacity": 1.0,
-      "tilesUrl": "tiles/confirmed_presence/{z}/{x}/{y}.png",
-      "minZoom": 10,
-      "maxZoom": 16,
-      "tileSize": 256,
-      "tileCount": 40
-    },
-    {
-      "type": "vector",
-      "renderMode": "tiles",
-      "order": 1,
-      "id": "clipped_bedrock",
-      "name": "clipped_bedrock",
-      "bbox": [
-        -73.4846706123843,
-        43.502235212963896,
-        -73.40901525756375,
-        43.55889843172227
-      ],
-      "opacity": 1.0,
-      "tilesUrl": "tiles/clipped_bedrock/{z}/{x}/{y}.png",
-      "minZoom": 10,
-      "maxZoom": 16,
-      "tileSize": 256,
-      "tileCount": 326
-    },
-    {
-      "type": "vector",
-      "renderMode": "tiles",
-      "order": 2,
-      "id": "clipped_dec_lands",
-      "name": "clipped_dec_lands",
-      "bbox": [
-        -73.46940188969448,
-        43.48501715294671,
-        -73.42343899703266,
-        43.54896594833955
-      ],
-      "opacity": 1.0,
-      "tilesUrl": "tiles/clipped_dec_lands/{z}/{x}/{y}.png",
-      "minZoom": 10,
-      "maxZoom": 16,
-      "tileSize": 256,
-      "tileCount": 223
-    },
-    {
-      "type": "raster",
-      "renderMode": "tiles",
-      "order": 3,
-      "id": "dem_1m-copy",
-      "name": "dem_1m copy",
-      "bbox": [
-        -73.48530450730942,
-        43.47688172308042,
-        -73.40901525756374,
-        43.558898431722234
-      ],
-      "opacity": 1.0,
-      "queryable": false,
-      "tilesUrl": "tiles/dem_1m-copy/{z}/{x}/{y}.png",
-      "minZoom": 10,
-      "maxZoom": 16,
-      "tileSize": 256,
-      "tileCount": 453
-    },
-    {
-      "type": "raster",
-      "renderMode": "tiles",
-      "order": 4,
-      "id": "elevation_1000ft_demarcation",
-      "name": "elevation_1000ft_demarcation",
-      "bbox": [
-        -73.48530450731046,
-        43.47688172308142,
-        -73.40901525756476,
-        43.55889843172323
-      ],
-      "opacity": 1.0,
-      "queryable": false,
-      "tilesUrl": "tiles/elevation_1000ft_demarcation/{z}/{x}/{y}.png",
-      "minZoom": 10,
-      "maxZoom": 16,
-      "tileSize": 256,
-      "tileCount": 453
-    },
-    {
-      "type": "raster",
-      "renderMode": "tiles",
-      "order": 5,
-      "id": "stream_segments",
-      "name": "stream_segments",
-      "bbox": [
-        -73.48530450731046,
-        43.47688172308142,
-        -73.40901525756476,
-        43.55889843172323
-      ],
-      "opacity": 1.0,
-      "queryable": false,
-      "tilesUrl": "tiles/stream_segments/{z}/{x}/{y}.png",
-      "minZoom": 10,
-      "maxZoom": 16,
-      "tileSize": 256,
-      "tileCount": 453
-    },
-    {
+      "defaultVisible": true,
       "type": "vector",
       "renderMode": "geojson",
-      "id": "not_detected",
-      "name": "not_detected",
-      "order": 6,
       "bbox": [
-        -73.4415358,
-        43.5274613,
-        -73.4252806,
-        43.5374603
+        -73.432959,
+        43.5265624,
+        -73.4317146,
+        43.5274813
       ],
-      "opacity": 1.0,
-      "file": "not_detected_points.geojson",
+      "file": "unconfirmed_presence_points.geojson",
+      "pointShape": "square",
       "style": {
         "mode": "single",
         "style": {
           "kind": "point",
-          "radius": 5.5,
-          "color": "#e8d6ff",
-          "fillColor": "#a000ff",
+          "radius": 5,
+          "color": "#ffffff",
+          "fillColor": "#141414",
+          "weight": 1.5,
+          "opacity": 1,
+          "fillOpacity": 1
+        }
+      }
+    },
+    {
+      "id": "02_whitehall_non_detects_source",
+      "name": "HWA Non-detections",
+      "order": 1,
+      "opacity": 1.0,
+      "defaultVisible": true,
+      "type": "vector",
+      "renderMode": "geojson",
+      "bbox": [
+        -73.455379,
+        43.5255676,
+        -73.4252806,
+        43.5432451
+      ],
+      "file": "not_detected_points.geojson",
+      "pointShape": "circle",
+      "style": {
+        "mode": "single",
+        "style": {
+          "kind": "point",
+          "radius": 4,
+          "color": "#E69F00",
+          "fillColor": "#E69F00",
+          "weight": 2,
+          "opacity": 1,
+          "fillOpacity": 0
+        }
+      }
+    },
+    {
+      "id": "03_whitehall_confirmed_presence_source",
+      "name": "Confirmed HWA Presence",
+      "order": 2,
+      "opacity": 1.0,
+      "defaultVisible": true,
+      "type": "vector",
+      "renderMode": "geojson",
+      "bbox": [
+        -73.4293923,
+        43.5337413,
+        -73.4251342,
+        43.5357037
+      ],
+      "file": "confirmed_presence_points.geojson",
+      "pointShape": "circle",
+      "style": {
+        "mode": "single",
+        "style": {
+          "kind": "point",
+          "radius": 5,
+          "color": "#ffffff",
+          "fillColor": "#FF3030",
           "weight": 1.5,
           "opacity": 1,
           "fillOpacity": 1
@@ -149,9 +92,46 @@
     {
       "type": "vector",
       "renderMode": "tiles",
-      "order": 7,
-      "id": "the_saddles_state_forest_trail",
-      "name": "The_Saddles_State_Forest_Trail",
+      "order": 3,
+      "id": "04_public_land_boundary",
+      "name": "Public Land Boundary",
+      "bbox": [
+        -73.46940188969448,
+        43.48501715294671,
+        -73.42343899703266,
+        43.54896594833955
+      ],
+      "opacity": 1.0,
+      "tilesUrl": "tiles/04_public_land_boundary/{z}/{x}/{y}.png",
+      "minZoom": 10,
+      "maxZoom": 16,
+      "tileSize": 256,
+      "tileCount": 223,
+      "defaultVisible": true
+    },
+    {
+      "id": "05_whitehall_annotations_source",
+      "name": "Geographic Annotations",
+      "order": 4,
+      "opacity": 1.0,
+      "defaultVisible": true,
+      "type": "vector",
+      "renderMode": "annotations",
+      "bbox": [
+        -73.4391722333088,
+        43.52646812949266,
+        -73.42818438664817,
+        43.536338256981985
+      ],
+      "file": "whitehall_annotations.geojson",
+      "minLabelZoom": 15
+    },
+    {
+      "type": "vector",
+      "renderMode": "tiles",
+      "order": 5,
+      "id": "06_the_saddles_state_forest_trail",
+      "name": "The Saddles State Forest Trail",
       "bbox": [
         -73.46301,
         43.52599,
@@ -159,74 +139,39 @@
         43.5467
       ],
       "opacity": 1.0,
-      "tilesUrl": "tiles/the_saddles_state_forest_trail/{z}/{x}/{y}.png",
+      "tilesUrl": "tiles/06_the_saddles_state_forest_trail/{z}/{x}/{y}.png",
       "minZoom": 10,
       "maxZoom": 16,
       "tileSize": 256,
-      "tileCount": 71
+      "tileCount": 71,
+      "defaultVisible": true
     },
     {
       "type": "vector",
-      "renderMode": "annotations",
-      "order": 8,
-      "id": "whitehall_annotations",
-      "name": "whitehall_annotations",
-      "bbox": [
-        -73.4391722333088,
-        43.53051238424212,
-        -73.42818438664817,
-        43.536338256981985
-      ],
-      "opacity": 1.0,
-      "file": "whitehall_annotations.geojson",
-      "minLabelZoom": 15
-    },
-    {
-      "type": "raster",
       "renderMode": "tiles",
-      "order": 9,
-      "id": "dem_1m",
-      "name": "dem_1m",
+      "order": 6,
+      "id": "07_bedrock_geology",
+      "name": "Bedrock Geology",
       "bbox": [
-        -73.48530450730942,
-        43.47688172308042,
-        -73.40901525756374,
-        43.558898431722234
+        -73.4846706123843,
+        43.502235212963896,
+        -73.40901525756375,
+        43.55889843172227
       ],
       "opacity": 1.0,
-      "queryable": false,
-      "tilesUrl": "tiles/dem_1m/{z}/{x}/{y}.png",
+      "tilesUrl": "tiles/07_bedrock_geology/{z}/{x}/{y}.png",
       "minZoom": 10,
       "maxZoom": 16,
       "tileSize": 256,
-      "tileCount": 453
+      "tileCount": 326,
+      "defaultVisible": false
     },
     {
       "type": "raster",
       "renderMode": "tiles",
-      "order": 10,
-      "id": "first-light-jan",
-      "name": "First Light Jan",
-      "bbox": [
-        -73.48530450730942,
-        43.47688172308042,
-        -73.40901525756374,
-        43.558898431722234
-      ],
-      "opacity": 1.0,
-      "queryable": false,
-      "tilesUrl": "tiles/first-light-jan/{z}/{x}/{y}.png",
-      "minZoom": 10,
-      "maxZoom": 16,
-      "tileSize": 256,
-      "tileCount": 453
-    },
-    {
-      "type": "raster",
-      "renderMode": "tiles",
-      "order": 11,
-      "id": "hcd_v1_score",
-      "name": "hcd_v1_score",
+      "order": 7,
+      "id": "08_hcd-v1_score",
+      "name": "HCD-V1 Score",
       "bbox": [
         -73.48530450731046,
         43.47688172308142,
@@ -235,18 +180,19 @@
       ],
       "opacity": 1.0,
       "queryable": false,
-      "tilesUrl": "tiles/hcd_v1_score/{z}/{x}/{y}.png",
+      "tilesUrl": "tiles/08_hcd-v1_score/{z}/{x}/{y}.png",
       "minZoom": 10,
       "maxZoom": 16,
       "tileSize": 256,
-      "tileCount": 453
+      "tileCount": 453,
+      "defaultVisible": false
     },
     {
       "type": "raster",
       "renderMode": "tiles",
-      "order": 12,
-      "id": "slope_1m_dem",
-      "name": "slope_1m_dem",
+      "order": 8,
+      "id": "09_contours_50ft_spacing",
+      "name": "Elevation Contours — 50 ft",
       "bbox": [
         -73.48530450730942,
         43.47688172308042,
@@ -255,17 +201,60 @@
       ],
       "opacity": 1.0,
       "queryable": false,
-      "tilesUrl": "tiles/slope_1m_dem/{z}/{x}/{y}.png",
+      "tilesUrl": "tiles/09_contours_50ft_spacing/{z}/{x}/{y}.png",
       "minZoom": 10,
       "maxZoom": 16,
       "tileSize": 256,
-      "tileCount": 453
+      "tileCount": 453,
+      "defaultVisible": false
     },
     {
       "type": "raster",
       "renderMode": "tiles",
-      "order": 13,
-      "id": "winter-morning-solar-exposure",
+      "order": 9,
+      "id": "10_dem_1m_rainbow",
+      "name": "Elevation — Rainbow",
+      "bbox": [
+        -73.48530450730942,
+        43.47688172308042,
+        -73.40901525756374,
+        43.558898431722234
+      ],
+      "opacity": 1.0,
+      "queryable": false,
+      "tilesUrl": "tiles/10_dem_1m_rainbow/{z}/{x}/{y}.png",
+      "minZoom": 10,
+      "maxZoom": 16,
+      "tileSize": 256,
+      "tileCount": 453,
+      "defaultVisible": false
+    },
+    {
+      "type": "raster",
+      "renderMode": "tiles",
+      "order": 10,
+      "id": "11_dem_1m_hillshade",
+      "name": "Hillshade",
+      "bbox": [
+        -73.48530450730942,
+        43.47688172308042,
+        -73.40901525756374,
+        43.558898431722234
+      ],
+      "opacity": 1.0,
+      "queryable": false,
+      "tilesUrl": "tiles/11_dem_1m_hillshade/{z}/{x}/{y}.png",
+      "minZoom": 10,
+      "maxZoom": 16,
+      "tileSize": 256,
+      "tileCount": 453,
+      "defaultVisible": true
+    },
+    {
+      "type": "raster",
+      "renderMode": "tiles",
+      "order": 11,
+      "id": "12_winter_morning_solar_exposure",
       "name": "Winter Morning Solar Exposure",
       "bbox": [
         -73.48530450730942,
@@ -275,11 +264,33 @@
       ],
       "opacity": 1.0,
       "queryable": false,
-      "tilesUrl": "tiles/winter-morning-solar-exposure/{z}/{x}/{y}.png",
+      "tilesUrl": "tiles/12_winter_morning_solar_exposure/{z}/{x}/{y}.png",
       "minZoom": 10,
       "maxZoom": 16,
       "tileSize": 256,
-      "tileCount": 453
+      "tileCount": 453,
+      "defaultVisible": false
+    },
+    {
+      "type": "raster",
+      "renderMode": "tiles",
+      "order": 12,
+      "id": "13_slope_1m_basis",
+      "name": "Terrain Slope",
+      "bbox": [
+        -73.48530450730942,
+        43.47688172308042,
+        -73.40901525756374,
+        43.558898431722234
+      ],
+      "opacity": 1.0,
+      "queryable": false,
+      "tilesUrl": "tiles/13_slope_1m_basis/{z}/{x}/{y}.png",
+      "minZoom": 10,
+      "maxZoom": 16,
+      "tileSize": 256,
+      "tileCount": 453,
+      "defaultVisible": false
     }
   ],
   "legend": "legend.json",

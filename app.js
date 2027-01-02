@@ -291,7 +291,8 @@
       const inp = document.createElement("input");
       inp.type = "checkbox";
       inp.id = id;
-      inp.checked = true;
+      inp.checked = rec.meta.defaultVisible !== false;
+      setRecordVisible(map, rec, inp.checked);
       inp.setAttribute("aria-label", "Show layer: " + (rec.meta.name || "layer"));
       const lab = el("label", { for: id });
       lab.appendChild(document.createTextNode(rec.meta.name || "Layer"));
@@ -1285,6 +1286,13 @@
           const sym = pickSymbolStyle(styleDef, feature, fallbackColor);
           const o = circleOptionsFromSymbol(sym, fallbackColor);
           o.pane = hitPane;
+          if (layerMeta.pointShape === "square") {
+            const square = document.createElement("span");
+            square.style.cssText = "display:block;width:10px;height:10px;box-sizing:border-box;background:#141414;border:1.5px solid #ffffff;";
+            return L.marker(latlng, {pane: hitPane, interactive: false, keyboard: false,
+              icon: L.divIcon({className: "whitehall-presence-square", html: square,
+                iconSize: [10, 10], iconAnchor: [5, 5]})});
+          }
           return L.circleMarker(latlng, o);
         },
         onEachFeature: function (feature, lyr) {
